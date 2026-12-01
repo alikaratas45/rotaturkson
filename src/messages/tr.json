@@ -335,6 +335,11 @@
     "delete": "Sil",
     "pinnedComment": "Öne Çıkarılan Yorum"
   },
+  "FeedbackPage": {
+    "backToHome": "Ana Sayfaya Dön",
+    "pageTitle": "Geri Bildirim",
+    "pageSubtitle": "Deneyimlerinizi bizimle paylaşın ve topluluk geri bildirimlerini görüntüleyin."
+  },
   "SponsorshipPage": {
     "metaTitle": "Sponsorluk ve Reklam - RotaTurk",
     "metaDescription": "RotaTurk ile markanızı binlerce gezginle buluşturun. Sponsorluk fırsatlarını keşfedin.",

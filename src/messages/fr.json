@@ -325,6 +325,11 @@
     "delete": "Supprimer",
     "pinnedComment": "Commentaire Mis en Avant"
   },
+  "FeedbackPage": {
+    "backToHome": "Retour à l’accueil",
+    "pageTitle": "Commentaires",
+    "pageSubtitle": "Partagez votre expérience et consultez les commentaires de la communauté."
+  },
   "SponsorshipPage": {
     "metaTitle": "Sponsoring et Publicité - RotaTurk",
     "metaDescription": "Rencontrez votre marque avec des milliers de voyageurs via RotaTurk. Explorez les opportunités de parrainage.",

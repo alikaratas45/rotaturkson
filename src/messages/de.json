@@ -325,6 +325,11 @@
     "delete": "Sil",
     "pinnedComment": "Hervorgehobener Kommentar"
   },
+  "FeedbackPage": {
+    "backToHome": "Zurück zur Startseite",
+    "pageTitle": "Feedback",
+    "pageSubtitle": "Teilen Sie Ihre Erfahrungen und lesen Sie Feedback aus der Community."
+  },
   "SponsorshipPage": {
     "metaTitle": "Sponsoring & Werbung - RotaTurk",
     "metaDescription": "Bringen Sie Ihre marka mit RotaTurk zu Tausenden von Reisenden. Entdecken Sie Sponsoring-Möglichkeiten.",

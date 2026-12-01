@@ -335,6 +335,11 @@
     "delete": "Delete",
     "pinnedComment": "Featured Comment"
   },
+  "FeedbackPage": {
+    "backToHome": "Back to Home",
+    "pageTitle": "Feedback",
+    "pageSubtitle": "Share your experience with us and browse feedback from the community."
+  },
   "SponsorshipPage": {
     "metaTitle": "Sponsorship & Advertising - RotaTurk",
     "metaDescription": "Meet your brand with thousands of travelers via RotaTurk. Explore sponsorship opportunities.",
